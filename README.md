@@ -92,7 +92,7 @@ It lets you add, edit, merge, and manage multiple animation layers with blending
 - Reorder layers (move up/down).
 - Simple UI in the **3D View > Sidebar > Animation tab**.
 
-### 9. [Graph Editor Scale Cage]([https://github.com/evilmushroom/Blender_CageSelection_Addon](https://github.com/evilmushroom/Blender_CageSelection_Addon))
+### 9. [Graph Editor Scale Cage](https://github.com/evilmushroom/Blender_CageSelection_Addon)
 An experimental cage-style transformation tool for the Blender Graph Editor, providing on-screen handles to scale, move, and frame-snap selected keyframes.
 
 - **Features**:
