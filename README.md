@@ -92,6 +92,19 @@ It lets you add, edit, merge, and manage multiple animation layers with blending
 - Reorder layers (move up/down).
 - Simple UI in the **3D View > Sidebar > Animation tab**.
 
+### 9. [Graph Editor Scale Cage]([https://github.com/evilmushroom/Blender_CageSelection_Addon](https://github.com/evilmushroom/Blender_CageSelection_Addon))
+An experimental cage-style transformation tool for the Blender Graph Editor, providing on-screen handles to scale, move, and frame-snap selected keyframes.
+
+- **Features**:
+  - **Cage Handles**: Scale selected keyframes from corners, edges, or free-form with an on-screen transform cage.
+  - **MMB Move**: Middle-mouse drag inside the Graph Editor to translate selected keyframes freely.
+  - **Mirror Mode (Center Pivot)**: Scale relative to the center of the selection instead of the opposite edge/corner (configurable in Add-on Preferences).
+  - **Frame Snapping**: Snap keyframe time (and handles) to whole frame numbers during transformations.
+  - **Release-Update Reference**: Updates the reference bounds on mouse release for cumulative, chained adjustments.
+  - **Sidebar UI**: Accessible via the Graph Editor sidebar (N-Key) → Tool tab → Scale Cage Tool panel.
+
+> ⚠️ **Warning**: This add-on is highly experimental. Coordinate mapping errors under heavy zoom/pan or with normalized curves may cause residual movement or jumps. Save your file before use.
+
 ## How to Install
 
 1. Click the links above to visit the GitHub page of the add-on you'd like to install.
